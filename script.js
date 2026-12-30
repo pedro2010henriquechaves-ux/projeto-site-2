@@ -44,6 +44,9 @@ pers.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));link()}));
 esp.forEach(b=>b.addEventListener('click',()=>{
 const ativo=b.getAttribute('aria-pressed')!=='true';
 esp.forEach(x=>x.setAttribute('aria-pressed',String(ativo&&x===b)));link()}));
+$$('[data-pedir]').forEach(a=>a.addEventListener('click',()=>{
+const b=ops.find(o=>o.dataset.v===a.dataset.pedir);
+b.setAttribute('aria-pressed','true');err.hidden=true;link()}));
 form.addEventListener('input',link);
 form.addEventListener('submit',e=>e.preventDefault());
 link();
@@ -98,11 +101,4 @@ s=$('#st');
 s.className='st '+(ok?'on':'off');
 s.querySelector('b').textContent=ok?'Aberto agora':'Fechado agora';
 s.hidden=false}catch(_){}
-/* bichinhos flutuando no topo */
-if(!rm){
-const H=$('.hero'),E=['🐶','🐱','🐾'];
-for(let i=0;i<10;i++){
-const s=document.createElement('i');s.className='voa';s.textContent=E[i%3];
-s.style.cssText='left:'+(Math.random()*92).toFixed(1)+'%;animation-duration:'+(6+Math.random()*5).toFixed(2)+'s;animation-delay:-'+(Math.random()*10).toFixed(2)+'s';
-H.append(s)}}
 })();
