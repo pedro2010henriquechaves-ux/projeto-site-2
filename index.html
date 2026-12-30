@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pet Shop Bicho Urbano (demonstração)</title>
+<meta name="description" content="Pet shop em Florianópolis com banho e tosa, hospedagem e atendimento veterinário. Escolha o que seu pet precisa e peça atendimento pelo WhatsApp.">
+<meta name="theme-color" content="#073b2a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="paw" viewBox="0 0 100 100"><ellipse cx="50" cy="66" rx="22" ry="18"/><circle cx="22" cy="42" r="9"/><circle cx="40" cy="28" r="9"/><circle cx="60" cy="28" r="9"/><circle cx="78" cy="42" r="9"/></symbol></svg>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Principal"><a class="logo" href="#topo">🐾 Bicho <b>Urbano</b></a><a class="pill sm" href="#atendimento">Pedir atendimento</a></nav>
+
+<header class="hero" id="topo">
+<i class="blob b1"></i><i class="blob b2"></i>
+<svg class="paw" aria-hidden="true" style="--i:0;--x:5%;--y:14%;--r:65deg"><use href="#paw"/></svg>
+<svg class="paw" aria-hidden="true" style="--i:1;--x:20%;--y:22%;--r:75deg"><use href="#paw"/></svg>
+<svg class="paw" aria-hidden="true" style="--i:2;--x:36%;--y:12%;--r:65deg"><use href="#paw"/></svg>
+<svg class="paw" aria-hidden="true" style="--i:3;--x:52%;--y:21%;--r:75deg"><use href="#paw"/></svg>
+<svg class="paw" aria-hidden="true" style="--i:4;--x:68%;--y:11%;--r:65deg"><use href="#paw"/></svg>
+<svg class="paw" aria-hidden="true" style="--i:5;--x:84%;--y:20%;--r:75deg"><use href="#paw"/></svg>
+<div class="wrap">
+<p class="tag hi" style="--i:0"><i></i>Pet Shop Bicho Urbano em Florianópolis</p>
+<h1><span class="hi" style="--i:1">Carinho</span> <span class="hi" style="--i:2">do focinho</span> <span class="hi" style="--i:3">ao rabo.</span></h1>
+<p class="lead hi" style="--i:4">Banho e tosa, hospedagem e atendimento veterinário para o seu pet.</p>
+<a class="pill wh big shine hi" style="--i:5" href="#atendimento">Pedir atendimento</a>
+</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div><span>Banho e tosa</span><span>Hospedagem</span><span>Atendimento veterinário</span><span>Ração</span><span>Acessórios</span></div></div>
+
+<main>
+<section class="sec">
+<h2 class="rv">Por que vir aqui</h2>
+<div class="grid">
+<div class="feat rv"><span class="ico">🛁</span><h3>Banho e tosa</h3><p>Seu pet limpinho, cheiroso e bem cuidado.</p></div>
+<div class="feat rv"><span class="ico">🏠</span><h3>Hospedagem</h3><p>Um lugar para o seu pet ficar quando você precisar.</p></div>
+<div class="feat rv"><span class="ico">🩺</span><h3>Atendimento veterinário</h3><p>Cuidado com a saúde do seu pet.</p></div>
+</div>
+</section>
+
+<section class="sec" id="atendimento">
+<h2 class="rv">Como podemos ajudar seu pet?</h2>
+<p class="sub rv">Escolha o assunto e conte um pouco mais. A mensagem abre pronta no WhatsApp, é só tocar em enviar.</p>
+<form class="card rv" id="form" novalidate>
+<fieldset><legend>Assunto (pode marcar mais de um)</legend>
+<div class="chips" id="op">
+<button type="button" data-v="Banho e tosa" aria-pressed="false">🛁 Banho e tosa</button>
+<button type="button" data-v="Hospedagem" aria-pressed="false">🏠 Hospedagem</button>
+<button type="button" data-v="Ração" aria-pressed="false">🦴 Ração</button>
+<button type="button" data-v="Acessórios" aria-pressed="false">🎀 Acessórios</button>
+<button type="button" data-v="Veterinário" aria-pressed="false">🩺 Veterinário</button>
+<button type="button" data-v="Outra dúvida" aria-pressed="false">💬 Outra dúvida</button>
+</div></fieldset>
+<div class="row">
+<label>Seu nome<input id="nome" autocomplete="given-name" placeholder="Ex.: Maria"></label>
+<label>Nome do pet<input id="pet" placeholder="Ex.: Thor"></label>
+</div>
+<fieldset><legend>Seu pet é (opcional)</legend>
+<div class="chips" id="esp"><button type="button" data-v="Cachorro" aria-pressed="false">🐶 Cachorro</button><button type="button" data-v="Gato" aria-pressed="false">🐱 Gato</button><button type="button" data-v="Outro" aria-pressed="false">🐾 Outro</button></div></fieldset>
+<fieldset><legend>Melhor período</legend>
+<div class="chips" id="per"><button type="button" data-v="Manhã" aria-pressed="true">Manhã</button><button type="button" data-v="Tarde" aria-pressed="false">Tarde</button></div></fieldset>
+<label>Quer contar mais? (opcional)<textarea id="obs" rows="3" placeholder="Ex.: ele é bem agitado e tem medo de secador"></textarea></label>
+<p class="err" id="err" role="alert" hidden>Escolha pelo menos um assunto para continuar.</p>
+<a class="pill wa big shine" id="zap" target="_blank" rel="noopener" href="https://wa.me/5548999694145">💬 Enviar pelo WhatsApp</a>
+<small>Você será levado ao WhatsApp com a mensagem pronta.</small>
+</form>
+</section>
+
+<section class="sec">
+<h2 class="rv">Onde e quando</h2>
+<div class="loc rv" style="margin-top:1.6rem">
+<span class="st" id="st" hidden><i></i><b></b></span>
+<p><b>R. Profa. Antonieta de Barros, 329, Canto</b><br>Florianópolis</p>
+<p>Segunda a sexta, 9h às 18h30<br><a href="tel:+5548999694145">(48) 99969-4145</a></p>
+<div class="acts"><a class="pill wh" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Pet+Shop+Bicho+Urbano&amp;query_place_id=ChIJr7Sw00s3J5URfrEXiXQrf88">📍 Abrir no Google Maps</a><a class="pill ol" href="tel:+5548999694145">📞 Ligar</a></div>
+</div>
+</section>
+
+<section class="sec">
+<h2 class="rv">Dúvidas frequentes</h2>
+<div style="margin-top:1.6rem">
+<details class="rv"><summary>Como peço atendimento?</summary><p>Escolha o assunto acima, preencha seus dados e toque em “Enviar pelo WhatsApp”. A mensagem já abre pronta.</p></details>
+<details class="rv"><summary>Onde fica?</summary><p>O endereço e a rota estão em “Onde e quando”.</p></details>
+<details class="rv"><summary>Quanto custa?</summary><p>Consulte valores diretamente pelo WhatsApp ou pelo telefone.</p></details>
+</div>
+</section>
+</main>
+
+<footer><p><b>Pet Shop Bicho Urbano</b><br>R. Profa. Antonieta de Barros, 329, Canto, Florianópolis</p><p class="demo">Proposta de site. Ainda não é o site oficial da empresa.</p></footer>
+
+<a class="fab" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener" href="https://wa.me/5548999694145?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Pet%20Shop%20Bicho%20Urbano%20e%20gostaria%20de%20falar%20com%20voc%C3%AAs.">💬</a>
+<script src="script.js"></script>
+</body>
+</html>
